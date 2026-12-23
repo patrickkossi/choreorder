@@ -1,4 +1,4 @@
-\# ChoreOrder
+# ChoreOrder
 
 
 
@@ -6,7 +6,7 @@ ChoreOrder je aplikacija za kućanstvo za lakšu raspodijelu i praćenje obavlje
 
 
 
-\## Tehnologije 
+## Tehnologije 
 
 * Mobilna aplikacija: Kotlin
 * Backend: ASP.NET Core Web API
@@ -19,7 +19,7 @@ ChoreOrder je aplikacija za kućanstvo za lakšu raspodijelu i praćenje obavlje
 
 
 
-\## Struktura 
+## Struktura 
 
 
 
@@ -27,18 +27,17 @@ ChoreOrder je aplikacija za kućanstvo za lakšu raspodijelu i praćenje obavlje
 * "backend/" - Web API
 
 
-
-\## Pokretanje
-
+## Pokretanje
 
 
-\### Backend
+
+### Backend
 
 Otvoriti visual studio i stisnuti start
 
 
 
-\### Android 
+### Android 
 
 Otvoriti android studio i stisnuti start
 
