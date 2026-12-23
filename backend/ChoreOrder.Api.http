@@ -1,0 +1,11 @@
+@ChoreOrder.Api_HostAddress = http://localhost:5053
+
+GET {{ChoreOrder.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ChoreOrder.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
